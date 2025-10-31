@@ -1,0 +1,33 @@
+{
+  "name": "civil-3d-visualizer",
+  "version": "1.0.0",
+  "description": "A modern Civil Construction 3D Visualizer with React Three Fiber frontend and Express backend",
+  "main": "index.js",
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm run install:client && npm run install:server",
+    "install:client": "cd client && npm install",
+    "install:server": "cd server && npm install",
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "civil-engineering",
+    "3d-visualization",
+    "react",
+    "three.js",
+    "construction"
+  ],
+  "author": "Suriya",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
